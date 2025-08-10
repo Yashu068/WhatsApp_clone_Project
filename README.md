@@ -37,3 +37,25 @@ How to run:
 - Run it on node js:
   - Client side: on the `client` directory type `npm start` (or `yarn`)
   - Server side: on the `server` directory type `npm start` (or `yarn`)
+ 
+user 1:
+email- yashu@gmail.com
+password- 123456
+
+user2:
+email- kunal@gmail.com
+password- 123456
+
+user3:
+email- devesh@gmail.com
+password- 123456
+
+user4:
+email- aman@gmail.com
+password- 123456
+
+user2:
+email- jatin@gmail.com
+password- 123456
+
+
